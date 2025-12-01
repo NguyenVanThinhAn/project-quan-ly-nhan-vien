@@ -87,6 +87,7 @@ int checkFormatDate(char *string){
 		ok = 0;
 	}
 
+
 	// Kiem tra dau '/' sau thang
 	if(string[5] != '/'){
 		printf("\nThieu dau '/' sau thang");
@@ -94,7 +95,6 @@ int checkFormatDate(char *string){
 	}
 
 	// Kiem tra 4 chu so nam
-	{
 		if((string[6] < '0' || string[6] > '9') ||
 		   (string[7] < '0' || string[7] > '9') ||
 		   (string[8] < '0' || string[8] > '9') ||
@@ -102,7 +102,6 @@ int checkFormatDate(char *string){
 			printf("\nNam khong hop le");
 			ok = 0;
 		}
-	}
 
 	if(!ok){
 		printf("\nCu phap date sai format(dd/mm/yyyy)");
@@ -531,7 +530,7 @@ void timekeeping(workDayData *arr, int *currentWorkDays, employeeData *employees
 	// Mac dinh trang thai la "di lam"
     strcpy(arr[i].status,"di lam");
 
-	// Tang so ngay lam viec cua nhan vien
+	// Tag so ngay lam viec cua nhan vien
 	employees[indexEmployee].workDay++;
 
 	// Tao ma giao dich tu dong (LOG001, LOG002,...)
